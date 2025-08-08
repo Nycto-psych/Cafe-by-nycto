@@ -1,0 +1,95 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: tan;
+  padding: 20px;
+  line-height: 1.6;
+  border-radius: 30px;
+}
+
+header{
+  background-color: rgba(199, 118, 118, 0.265);
+  padding: 30px;
+  text-align: center;
+}
+header h1{
+font-size: 36px;
+color: rgba(101, 67, 33, 0.9);
+}
+
+h2{
+color: rgba(101, 67, 33, 0.9);  
+}
+
+nav a{
+  margin: 0 15px;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover{
+  color: #61373789;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  padding: 70px;
+  background-color: rgba(132, 80, 80, 0.265);
+}
+
+.hero-text p{
+font-size: 18px;
+margin-bottom: 30px;
+}
+
+button{
+  background-color: rgba(101, 67, 33, 0.9);
+  border-radius: 10px;
+  border: 0px;
+  padding: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s; background-color: 0.3s; 
+  text-decoration: none;
+  list-style-type: none;
+  text-decoration-line: none;
+}
+
+button:hover{
+color: #61373789;
+ transform: scale(1.05);
+}
+
+.features{
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #61373789;
+  padding: 40px;
+
+}
+
+.card{
+  background-color: rgba(101, 67, 33, 0.9);
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  font-size: 15px;
+  transition: 0.3s; background-color: 0.3s; 
+  font-weight: bold;
+}
+
+.card:hover{
+  transform: scale(1.05);
+  color: white
+}
+.coffee{
+  text-decoration: none;
+  color: aliceblue;
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {  
+           background-color: #fefefe;
+           font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .menu {
+            padding: 0 10px 30px 10px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-gap: 20px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .heading {
+            background-color: tan;
+            color: aliceblue;
+            grid-column: 1 / -1;
+            padding: 30px 0;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .heading > h1 {
+            font-weight: 400;
+            letter-spacing: 10px;
+            font-size: 32px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .heading > h3 {
+            font-weight: 600;
+            letter-spacing: 5px;
+            text-transform: uppercase; 
+            font-size: 22px; 
+            margin-top: 5px;
+        }
+
+        .drink-items, .food-items {
+            display: flex;
+            flex-direction: column;
+            border-radius: 15px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .drink-items img, .food-items img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .details{
+            padding:10px
+        }
+        .details-sub{
+           margin-bottom: 10px;
+            font-size: 16px;
+            display: grid;
+            align-items: center;
+            justify-content: space-between;
+            align-self: stretch;
+            
+        }
+            .details button{
+                padding: 8px 15px;
+                text-align: center;
+                transition: 0.3s;
+                border-radius: 8px;
+                cursor: pointer;
+                border: none;
+                background-color: tan;
+                margin-top: 10px;
+            }
+
+        .details button:hover {
+            background: #5a3600;
+        }
+
+        .price{
+            text-align: right;
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <div class="heading">
+            <h1>Cafe By Nycto</h1>
+            <h3>&mdash;Menu&mdash;</h3>
+        </div>
+
+        <div class="drink-items">
+            <img src="latte.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Latte</h5>
+                    <h5 class="price">$4.50</h5>
+                </div>
+                <p>Smooth espresso blended with steamed milk, topped with a light layer of foam.<br>
+                A creamy classic that’s perfect for a cozy, relaxing sip.</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="food-items">
+            <img src="cheesecake.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Cheesecake</h5>
+                    <H5 class="price">$5.50</H5>
+                </div>
+                <p>Smooth and creamy cheesecake with a buttery biscuit base.<br>
+               A classic dessert that melts in your mouth with every bite.</p>
+               <button>Add To Cart</button>
+            </div>
+        </div>
+
+        
+
+        
+        <div class="food-items">
+            <img src="brownie.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Brownie w Ice Cream</h5>
+                    <h5 class="price">$6.00</h5>
+                </div>
+                <p>Warm, fudgy chocolate brownie served with a scoop 
+                    of creamy vanilla ice cream.<br>
+                 A rich, melty combo that satisfies every sweet craving.</p>
+                 <button>Add To Cart</button>
+
+            </div>
+        </div>
+
+          <div class="food-items">
+            <img src="croissants.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Croissants</h5>
+                    <h5 class="price">$3.25</h5>
+                </div>
+                <p>Flaky, buttery croissants baked to golden perfection.<br>
+             Perfect for a light snack or paired with your favorite coffee.</p>
+<button>Add To Cart</button>
+            </div>
+        </div>
+
+        
+        <div class="drink-items">
+            <img src="lotus.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Lotus Sundae</h5>
+                    <h5 class="price">$6.25</h5>
+                </div>
+                <p>A creamy sundae swirled with rich Lotus Biscoff spread.<br>
+                Topped with crunchy biscuit crumbles for pure indulgence.</p>
+                <button>Add To Cart</button>
+            </div>
+        </div>
+
+<div class="food-items">
+            <img src="mochi.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Mochi</h5>
+                    <h5 class="price">$4.00</h5>
+                </div>
+                <p>Soft and chewy Japanese rice cakes with a sweet, creamy filling.<br>
+              A delightful bite-sized dessert that melts in your mouth.</p>
+              <button>Add To Cart</button>
+            </div>
+        </div>
+        
+
+        <div class="food-items">
+            <img src="milkshake.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Chocolate Milkshake</h5>
+                    <h5 class="price">$5.75</h5>
+                </div>
+                <p>Fresh chocolate milkshake poured over ice for a crisp, energizing kick.<br>
+                Perfectly refreshing on warm days.</p>
+                <button>Add To Cart</button>
+            </div>
+        </div>
+
+        
+        <div class="drink-items">
+            <img src="coffee.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Iced Coffee</h5>
+                    <h5 class="price">$5.75</h5>
+                </div>
+                <p>Freshly brewed coffee poured over ice for a crisp, energizing kick.<br>
+                Perfectly refreshing on warm days.</p>
+                <button>Add To Cart</button>
+            </div>
+        </div>
+
+<div class="drink-items">
+            <img src="americano.jpg">
+            <div class="details">
+                <div class="details-sub">
+                    <h5>Iced Americano</h5>
+                    <h5 class="price">$3.75</h5>
+                </div>
+                <p>Bold espresso shots poured over chilled water and ice.<br>
+                Smooth, strong, and refreshingly light.</p>
+                <button>Add To Cart</button>
+            </div>
+        </div>
+
+      
+        
+    </div> 
+</body>
+</html>
+
+
+         
